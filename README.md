@@ -186,11 +186,11 @@ Grouped by how recently I've shipped with it. Everything here appears in a repo 
 **Latest pushes**
 
 <!--START_SECTION:pushes-->
+- `2026-12-23` **[Auto_Email](https://github.com/harshsuiiii/Auto_Email)**
 - `2026-11-15` **[harshsuiiii-portfolio](https://github.com/harshsuiiii/harshsuiiii-portfolio)**
 - `2026-11-13` **[URL-Shortner](https://github.com/harshsuiiii/URL-Shortner)**
 - `2026-11-07` **[Auto-Redteaming-Agent](https://github.com/harshsuiiii/Auto-Redteaming-Agent)**
 - `2026-10-30` **[rate-limiter](https://github.com/harshsuiiii/rate-limiter)** — One shared limit across N servers, built on atomic Redis Lua scripts
-- `2026-10-26` **[botforge-saas](https://github.com/harshsuiiii/botforge-saas)** — Multi-tenant SaaS to create, embed and monitor AI chatbots
 <!--END_SECTION:pushes-->
 
 <picture>
