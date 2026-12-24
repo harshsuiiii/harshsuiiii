@@ -186,11 +186,11 @@ Grouped by how recently I've shipped with it. Everything here appears in a repo 
 **Latest pushes**
 
 <!--START_SECTION:pushes-->
+- `2026-12-24` **[MCP-Tool-Call-Firewall](https://github.com/harshsuiiii/MCP-Tool-Call-Firewall)**
 - `2026-12-23` **[Auto_Email](https://github.com/harshsuiiii/Auto_Email)**
 - `2026-11-15` **[harshsuiiii-portfolio](https://github.com/harshsuiiii/harshsuiiii-portfolio)**
 - `2026-11-13` **[URL-Shortner](https://github.com/harshsuiiii/URL-Shortner)**
 - `2026-11-07` **[Auto-Redteaming-Agent](https://github.com/harshsuiiii/Auto-Redteaming-Agent)**
-- `2026-10-30` **[rate-limiter](https://github.com/harshsuiiii/rate-limiter)** — One shared limit across N servers, built on atomic Redis Lua scripts
 <!--END_SECTION:pushes-->
 
 <picture>
